@@ -32,7 +32,7 @@
   - [AnimDynamics](Physics#animdynamics)
   - [Spring Controller](Physics#spring-controller-for-jiggle-bone-physic--wrote-by-misberave)
 
-- [ID Library](ID's-Library)
+• [ID Library](ID's-Library)
   - [Overview](ID's-Library#overview)
   - [Accessories](ID's-Library#accessories)
   - [Outfits & Armor](ID's-Library#outfits--armor)
