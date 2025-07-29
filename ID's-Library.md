@@ -1,6 +1,12 @@
+# EDENS ZERO Modding Asset Library
+
+A comprehensive reference for all modding assets, items, and equipment in EDENS ZERO.
+
+---
+
 ## Accessories
 
-### Back Accessories
+### Back Accessories (AccBack)
 | String ID | English Name | Corrected Name | DataTable | Folder ID | Meshes |
 |-----------|--------------|----------------|-----------|-----------|--------|
 | acc_back_001_name | Back Quiver | - | acc_back_001_1 | acc_back_001_1 | acc_back_001_1 |
@@ -15,7 +21,25 @@
 | acc_back_010_name | Guiron's Wings | - | acc_back_010_1 | acc_back_010_1 | acc_back_010_1 |
 | acc_back_011_name | Energy Injection | - | acc_back_011_1 | acc_back_011_1 | acc_back_011_1 |
 
-### Face Accessories
+### Body Accessories (AccShoulder, AccNeck)
+
+#### Shoulder Accessories
+| String ID | English Name | Corrected Name | DataTable | Folder ID | Meshes |
+|-----------|--------------|----------------|-----------|-----------|--------|
+| acc_shoulder_001_name | Shoulder Payo | - | acc_shoulder_001_1 | acc_shoulder_001_1 | acc_shoulder_001_1 |
+| acc_shoulder_002_name | Shoulder Kawpicatt | - | acc_shoulder_002_1 | acc_shoulder_002_1 | acc_shoulder_002_1 |
+| acc_shoulder_003_name | Cowgirl Bag | - | acc_shoulder_003_1 | acc_shoulder_003_1 | acc_shoulder_003_1 |
+
+#### Neck Accessories
+| String ID | English Name | Corrected Name | DataTable | Folder ID | Meshes |
+|-----------|--------------|----------------|-----------|-----------|--------|
+| acc_neck_001_name | B-Cuber Necklace | - | acc_neck_001_1 | acc_neck_001_1 | acc_neck_001_1 |
+| acc_neck_002_name | B-Cuber Choker | - | acc_neck_002_1 | acc_neck_002_1 | acc_neck_002_1 |
+| acc_neck_003_name | Waiter's Tie | Waiter's Bowtie | acc_neck_003_1 | acc_neck_003_1 | acc_neck_003_1 |
+| acc_neck_004_name | Chain Choker | - | acc_neck_004_1 | acc_neck_004_1 | acc_neck_004_1 |
+| acc_neck_005_name | Rogue Out Necklace | - | acc_neck_005_1 | acc_neck_005_1 | acc_neck_005_1 |
+
+### Face Accessories (AccFace)
 | String ID | English Name | Corrected Name | DataTable | Folder ID | Meshes |
 |-----------|--------------|----------------|-----------|-----------|--------|
 | acc_face_001_name | HUD | - | acc_face_001_1 | acc_face_001_1 | acc_face_001_1 |
@@ -28,7 +52,9 @@
 | acc_face_008_name | IUA Glasses | - | acc_face_008_1 | acc_face_008_1 | acc_face_008_1 |
 | acc_face_009_name | Hacking Glasses | - | acc_face_009_1 | acc_face_009_1 | acc_face_009_1 |
 
-### Head Accessories
+### Head Accessories (AccHead, AccMask)
+
+#### Head Accessories
 | String ID | English Name | Corrected Name | DataTable | Folder ID | Meshes |
 |-----------|--------------|----------------|-----------|-----------|--------|
 | acc_head_001_name | Cat Ears Headband | - | acc_head_001_1 | acc_head_001_1 | acc_head_001_1 |
@@ -43,24 +69,26 @@
 | acc_head_010_name | Alchemist Pin | - | acc_head_010_1 | acc_head_010_1 | acc_head_010_1 |
 | acc_head_011_name | Pino Ears Headband | - | acc_head_011_1 | acc_head_011_1 | acc_head_011_1 |
 
-### Other Accessories
-| Category | String ID | English Name | Corrected Name | DataTable | Folder ID |
-|----------|-----------|--------------|----------------|-----------|-----------|
-| Hip | acc_hip_001_name | Cat Tail | - | acc_hip_001_1 | acc_hip_001_1 |
-| Hip | acc_hip_002_name | Rabbit Tail | - | acc_hip_002_1 | acc_hip_002_1 |
-| Hip | acc_hip_003_name | Fox Tail | - | acc_hip_003_1 | acc_hip_003_1 |
-| Hip | acc_hip_004_name | Extra Arm Tail | - | acc_hip_004_1 | acc_hip_004_1 |
-| Mask | acc_mask_001_name | Mosco Head | - | acc_mask_001_1 | acc_mask_001_1 |
-| Mask | acc_mask_002_name | Tantimo Head | - | acc_mask_002_1 | acc_mask_002_1 |
-| Neck | acc_neck_001_name | B-Cuber Necklace | - | acc_neck_001_1 | acc_neck_001_1 |
-| Neck | acc_neck_002_name | B-Cuber Choker | - | acc_neck_002_1 | acc_neck_002_1 |
-| Neck | acc_neck_003_name | Waiter's Tie | Waiter's Bowtie | acc_neck_003_1 | acc_neck_003_1 |
-| Neck | acc_neck_004_name | Chain Choker | - | acc_neck_004_1 | acc_neck_004_1 |
-| Neck | acc_neck_005_name | Rogue Out Necklace | - | acc_neck_005_1 | acc_neck_005_1 |
-| Shoulder | acc_shoulder_001_name | Shoulder Payo | - | acc_shoulder_001_1 | acc_shoulder_001_1 |
-| Shoulder | acc_shoulder_002_name | Shoulder Kawpicatt | - | acc_shoulder_002_1 | acc_shoulder_002_1 |
-| Shoulder | acc_shoulder_003_name | Cowgirl Bag | - | acc_shoulder_003_1 | acc_shoulder_003_1 |
-| Waist | acc_waist_001_name | Gun Holster | - | acc_waist_001_1 | acc_waist_001_1 |
+#### Mask Accessories
+| String ID | English Name | Corrected Name | DataTable | Folder ID | Meshes |
+|-----------|--------------|----------------|-----------|-----------|--------|
+| acc_mask_001_name | Mosco Head | - | acc_mask_001_1 | acc_mask_001_1 | acc_mask_001_1 |
+| acc_mask_002_name | Tantimo Head | - | acc_mask_002_1 | acc_mask_002_1 | acc_mask_002_1 |
+
+### Waist Accessories (AccHip, AccWaist)
+
+#### Hip Accessories
+| String ID | English Name | Corrected Name | DataTable | Folder ID | Meshes |
+|-----------|--------------|----------------|-----------|-----------|--------|
+| acc_hip_001_name | Cat Tail | - | acc_hip_001_1 | acc_hip_001_1 | acc_hip_001_1 |
+| acc_hip_002_name | Rabbit Tail | - | acc_hip_002_1 | acc_hip_002_1 | acc_hip_002_1 |
+| acc_hip_003_name | Fox Tail | - | acc_hip_003_1 | acc_hip_003_1 | acc_hip_003_1 |
+| acc_hip_004_name | Extra Arm Tail | - | acc_hip_004_1 | acc_hip_004_1 | acc_hip_004_1 |
+
+#### Waist Accessories
+| String ID | English Name | Corrected Name | DataTable | Folder ID | Meshes |
+|-----------|--------------|----------------|-----------|-----------|--------|
+| acc_waist_001_name | Gun Holster | - | acc_waist_001_1 | acc_waist_001_1 | acc_waist_001_1 |
 
 ### Pino Costumes
 | String ID | English Name | DataTable | Folder ID | Meshes |
