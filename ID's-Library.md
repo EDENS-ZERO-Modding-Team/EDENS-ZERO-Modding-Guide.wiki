@@ -2,8 +2,6 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>EDENS ZERO Modding Asset Library</h1>
 <p>A comprehensive reference for all modding assets, items, and equipment in EDENS ZERO.</p>
-<h2>Accessories</h2>
-<h3>Back Accessories</h3>
 <hr>
 <h2>Asset Information</h2>
 <h3>File Structure</h3>
