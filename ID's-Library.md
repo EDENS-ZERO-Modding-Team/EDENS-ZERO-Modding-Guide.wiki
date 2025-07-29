@@ -4,22 +4,6 @@
 <p>A comprehensive reference for all modding assets, items, and equipment in EDENS ZERO.</p>
 <h2>Accessories</h2>
 <h3>Back Accessories</h3>
-
-String ID | English Name | Corrected Name | DataTable | Folder ID | Meshes
--- | -- | -- | -- | -- | --
-acc_back_001_name | Back Quiver | - | acc_back_001_1 | acc_back_001_1 | acc_back_001_1
-acc_back_002_name | Hero Sword | - | acc_back_002_1 | acc_back_002_1 | acc_back_002_1
-acc_back_003_name | Dragon Wings | - | acc_back_003_1 | acc_back_003_1 | acc_back_003_1
-acc_back_004_name | Mercury's Raiment | - | acc_back_004_1 | acc_back_004_1 | acc_back_004_1
-acc_back_005_name | Saturn Crystal | Saturn Staff | acc_back_005_1 | acc_back_005_1 | acc_back_005_1
-acc_back_006_name | Pino Ribbon | - | acc_back_006_1 | acc_back_006_1 | acc_back_006_1
-acc_back_007_name | Elsie's Pirate Flag | - | acc_back_007_1 | acc_back_007_1 | acc_back_007_1
-acc_back_008_name | Demon King's Flag | - | acc_back_008_1 | acc_back_008_1 | acc_back_008_1
-acc_back_009_name | Mercenary Wings | - | acc_back_009_1 | acc_back_009_1 | acc_back_009_1
-acc_back_010_name | Guiron's Wings | - | acc_back_010_1 | acc_back_010_1 | acc_back_010_1
-acc_back_011_name | Energy Injection | - | acc_back_011_1 | acc_back_011_1 | acc_back_011_1
-
-
 <hr>
 <h2>Asset Information</h2>
 <h3>File Structure</h3>
