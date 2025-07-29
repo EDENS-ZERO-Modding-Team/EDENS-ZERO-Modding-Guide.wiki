@@ -111,13 +111,6 @@ Example: pc02_001 (Rebecca's first outfit)
 
 A comprehensive reference for all modding assets, items, and equipment in EDENS ZERO.
 
-## Quick Navigation
-- [[Accessories](https://claude.ai/chat/ID's-Library#accessories)](ID's-Library#accessories)
-- [[Outfits & Armor](https://claude.ai/chat/ID's-Library#outfits--armor)](ID's-Library#outfits--armor)
-- [[Weapons](https://claude.ai/chat/ID's-Library#weapons)](ID's-Library#weapons)
-- [[Asset Information](https://claude.ai/chat/ID's-Library#asset-information)](ID's-Library#asset-information)
-- [[Modding Guidelines](https://claude.ai/chat/ID's-Library#modding-guidelines)](ID's-Library#modding-guidelines)
-
 ---
 
 ## Accessories
