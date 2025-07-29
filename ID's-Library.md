@@ -2,15 +2,6 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>EDENS ZERO Modding Asset Library</h1>
 <p>A comprehensive reference for all modding assets, items, and equipment in EDENS ZERO.</p>
-<h2>Quick Navigation</h2>
-<ul>
-<li><a href="s-Library#accessories">Accessories</a></li>
-<li><a href="s-Library#outfits--armor">Outfits &amp; Armor</a></li>
-<li><a href="s-Library#weapons">Weapons</a></li>
-<li><a href="s-Library#asset-information">Asset Information</a></li>
-<li><a href="s-Library#modding-guidelines">Modding Guidelines</a></li>
-</ul>
-<hr>
 <h2>Accessories</h2>
 <h3>Back Accessories</h3>
 
