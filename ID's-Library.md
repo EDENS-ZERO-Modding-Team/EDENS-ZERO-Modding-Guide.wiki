@@ -4,11 +4,11 @@
 <p>A comprehensive reference for all modding assets, items, and equipment in EDENS ZERO.</p>
 <h2>Quick Navigation</h2>
 <ul>
-<li><a href="https://claude.ai/chat/90dfb296-ed2b-4b0a-a812-1c7677d477bd#accessories">Accessories</a></li>
-<li><a href="https://claude.ai/chat/90dfb296-ed2b-4b0a-a812-1c7677d477bd#outfits--armor">Outfits &amp; Armor</a></li>
-<li><a href="https://claude.ai/chat/90dfb296-ed2b-4b0a-a812-1c7677d477bd#weapons">Weapons</a></li>
-<li><a href="https://claude.ai/chat/90dfb296-ed2b-4b0a-a812-1c7677d477bd#asset-information">Asset Information</a></li>
-<li><a href="https://claude.ai/chat/90dfb296-ed2b-4b0a-a812-1c7677d477bd#modding-guidelines">Modding Guidelines</a></li>
+<li><a href="s-Library#accessories">Accessories</a></li>
+<li><a href="s-Library#outfits--armor">Outfits &amp; Armor</a></li>
+<li><a href="s-Library#weapons">Weapons</a></li>
+<li><a href="s-Library#asset-information">Asset Information</a></li>
+<li><a href="s-Library#modding-guidelines">Modding Guidelines</a></li>
 </ul>
 <hr>
 <h2>Accessories</h2>
@@ -121,11 +121,11 @@ Example: pc02_001 (Rebecca's first outfit)
 A comprehensive reference for all modding assets, items, and equipment in EDENS ZERO.
 
 ## Quick Navigation
-- [[Accessories](https://claude.ai/chat/90dfb296-ed2b-4b0a-a812-1c7677d477bd#accessories)](#accessories)
-- [[Outfits & Armor](https://claude.ai/chat/90dfb296-ed2b-4b0a-a812-1c7677d477bd#outfits--armor)](#outfits--armor)
-- [[Weapons](https://claude.ai/chat/90dfb296-ed2b-4b0a-a812-1c7677d477bd#weapons)](#weapons)
-- [[Asset Information](https://claude.ai/chat/90dfb296-ed2b-4b0a-a812-1c7677d477bd#asset-information)](#asset-information)
-- [[Modding Guidelines](https://claude.ai/chat/90dfb296-ed2b-4b0a-a812-1c7677d477bd#modding-guidelines)](#modding-guidelines)
+- [[Accessories](https://claude.ai/chat/ID's-Library#accessories)](ID's-Library#accessories)
+- [[Outfits & Armor](https://claude.ai/chat/ID's-Library#outfits--armor)](ID's-Library#outfits--armor)
+- [[Weapons](https://claude.ai/chat/ID's-Library#weapons)](ID's-Library#weapons)
+- [[Asset Information](https://claude.ai/chat/ID's-Library#asset-information)](ID's-Library#asset-information)
+- [[Modding Guidelines](https://claude.ai/chat/ID's-Library#modding-guidelines)](ID's-Library#modding-guidelines)
 
 ---
 
