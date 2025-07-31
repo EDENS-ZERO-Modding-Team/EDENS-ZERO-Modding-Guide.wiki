@@ -179,10 +179,10 @@ You must use **UE 4.27** — other versions will break compatibility.
 
 1. Open Skeletal Mesh asset
 2. Verify:
-  - Material slots match original names exactly
-  - Skeleton is assigned and named correctly
-  - Correct paths
-     - Hover mouse cursor over each name and it will show the folder path
+   - Material slots match original names exactly
+   - Skeleton is assigned and named correctly
+   - Correct paths
+      - Hover mouse cursor over each name and it will show the folder path
 
 ![UE4 mats check](https://github.com/user-attachments/assets/a6bf62b2-31c4-4db9-abb4-a256e178c0db)
 
