@@ -15,7 +15,7 @@ In this guide you will learn the basic workflow of modding Eden's Zero meshes fr
 - [Blender - Material Assignments](#check-material-assignments)
 - [Blender - Exporting (for UE4)](#exporting-fbx-from-blender)
 - [Unreal Engine 4](#unreal-engine-setup-ue-427-only)
-- [Preparing `.pak` for a mod](#packing-with-unrealpak)
+- [Packaging into a mod](#packing-with-unrealpak)
 
 ### Required Tools
 
