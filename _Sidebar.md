@@ -13,10 +13,13 @@
 
 • [Models](Models)
   - [Overview](Models#overview)
-  - [Previewing and Exporting](Models#previewing-and-exporting)
-  - [Importing to Blender](Models#importing-to-blender)
-  - [Importing to UE](Models#importing-to-ue)
-  - [Custom Model Import Guide](Custom-Model-Import-Guide)
+  - [Extracting with UModel](Models#exporting-from-umodel)
+  - [Blender Workflow](Models#blender-import--gltf-workflow-recommended)
+  - [Fixing Outline Meshes](Models#fixing-outline-meshes)
+  - [Material Assignments](Models#check-material-assignments)
+  - [Exporting to UE4](Models#exporting-fbx-from-blender)
+  - [Unreal Setup](Models#unreal-engine-setup-ue-427-only)
+  - [Packing the Mod](Models#packing-with-unrealpak)
 
 • [Materials](Materials)
   - [Overview](Materials#overview)
