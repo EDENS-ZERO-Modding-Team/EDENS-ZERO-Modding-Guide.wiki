@@ -220,8 +220,8 @@ You must use **UE 4.27** — other versions will break compatibility.
 > This makes your mesh mod usable by the game. In this example I am using the version that comes with a `.bat` for "drag n' drop" convenience.
 
 1. Create a folder with the following naming convention: `zNamedMod_P`  
-  - the first letter `z` ensures the mod is loaded after the main games `.pak`
-  - `_P` means it is a "patch" to the game
+   - the first letter `z` ensures the mod is loaded after the main games `.pak`
+   - `_P` means it is a "patch" to the game
 2. In that folder create another folder: `EDENSZERO`
 3. In you unreal project folder go to:
    ```
