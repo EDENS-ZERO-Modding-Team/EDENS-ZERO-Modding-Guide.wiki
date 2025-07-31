@@ -2,7 +2,7 @@
 
 *A complete guide to mesh-only modding (reusing in-game textures and materials)*
 
-*Last updated: July 30, 2025*
+*Last updated: July 31, 2025*
 
 ---
 
@@ -20,10 +20,14 @@ In this guide you will learn the basic workflow of modding Eden's Zero meshes fr
 ### Required Tools
 
 - [UModel (UE Viewer)](https://www.gildor.org/en/projects/umodel) — to extract game models
-- [Blender](https://www.blender.org/) (Latest version recommended)
-- **Blender PSK importer** or native `.gltf` support
+- [Blender](https://www.blender.org/) (Version 3.4 **or higher** recommended)
+- **Blender glTF importer**
+- [Blender 3.x PSK Addon](https://github.com/Befzz/blender3d_import_psk_psa)
+- [Blender 4.x PSK Addon](https://github.com/DarklightGames/io_scene_psk_psa/) (not as reliable as 3.x)
+  - Only imports 1 psk at a time
+  - Must rename armature from mesh name to "Armature"
 - [UAssetGUI](https://github.com/iAmAsval/UAssetGUI) — to inspect original asset metadata
-- **Unreal Engine 4.27** — must use this version
+- [Unreal Engine 4.27.2](<https://www.unrealengine.com/en-US/download>) — must use this version
 - [UnrealPak Tool](https://github.com/RiotOreO/unrealpak) — for packing the final mod
 
 ---
@@ -56,10 +60,10 @@ In this guide you will learn the basic workflow of modding Eden's Zero meshes fr
 
 ## Choosing .psk vs .gltf
 
-| Format  | Pros                                                               | Cons                                                                                       |
-| ------- | ------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ |
-| `.gltf` | Imports outline meshes and materials correctly; correct mesh scale | Armature appears different (bones rotated/smaller)                                         |
-| `.psk`  | Clean armature display in Blender                                  | Requires manual scale fix on import; may import broken or partial outline meshes           |
+| Format  | Pros                                                               | Cons                                                                                 |
+| ------- | ------------------------------------------------------------------ | ------------------------------------------------------------------------------------ |
+| `.gltf` | Correct mesh scale                                                 | Armature appears incorrectly (bones rotated/smaller)                                 |
+| `.psk`  | Clean armature display in Blender                                  | Requires manual scale fix on import; may import broken or partial outline meshes     |
 
 
 > Note: Weight painting and animation compatibility are equivalent for both formats.
@@ -79,7 +83,7 @@ Import the `.gltf` file directly via `File > Import > glTF 2.0`.
 
 ## Blender Import – .psk Workflow
 
-1. Install a recent `.psk` import plugin for Blender.
+1. Install the corresponding `import psk` plugin for your preferred Blender version.
 2. Import with the following settings:
    - **Bone Length**: `3m`
    - **Scale**: `0.01`
@@ -122,7 +126,7 @@ Many characters use a duplicated mesh with a special material to simulate black 
 
 ![Blender ex 4](https://github.com/user-attachments/assets/90c86a78-5be1-4922-9218-6affd4b2d2a7)
 
-> Incorrect slot names/order can break materials in-game. In this example I checked that each material had the correct assigned mesh. There should be two outline meshes and two clothing meshes for this example.
+> Incorrect slot names/order can break materials in-game. In this example I checked that each material had the correct assigned mesh. There should be two outline materials and two clothing materials for this example.
 
 
 
@@ -132,9 +136,12 @@ Many characters use a duplicated mesh with a special material to simulate black 
 
 Export your mesh using these settings:
 
-- **Geometry Smoothing**: `Face`
-- ✅ Enable **Only Deform Bones**
-- ❌ Disable **Add Leaf Bones**
+- ✅ Enable **Include > Selected Objects**
+  - Make sure your armature and mesh are selected
+- **Geometry > Smoothing**: `Face`
+- ✅ Enable **Geometry > Tangent Space**
+- ✅ Enable **Armature > Only Deform Bones**
+- ❌ Disable **Armature > Add Leaf Bones**
 
 ---
 
@@ -145,7 +152,7 @@ You must use **UE 4.27** — other versions will break compatibility.
 ### Project Setup
 
 1. Create a new **Blank** project
-2. Name and select "Create Project"
+2. Name it and select "Create Project"
 
 ![UE4 settings](https://github.com/user-attachments/assets/160e17bf-0d26-4b72-96fa-f2b8235420d6)
 
@@ -163,13 +170,15 @@ You must use **UE 4.27** — other versions will break compatibility.
     - Waist (clothing) material — `/Game/Assets/Characters/Players/pc02/pc02_015/color_01/MI_pc02_015_waist`
     - Skeletal mesh (the folder the Uasset was in originally) — `/Game/Assets/Characters/Players/pc02/pc02_015/pc02_015_5`
     - Base skeleton — `/Game/Assets/Characters/Players/pc00/pc00_base/pc00_base_Skeleton`
-> At the time of writing this it does seem that every player character shares the same base skeleton: pc00_base_Skeleton
+> At the time of writing this it does seem that every player character shares the same base skeleton: `pc00_base_Skeleton`
 
 ### Importing FBX
 
 1. Import your FBX into the same folder as the original Uasset
    - TIP: you can just drag and drop files into the content browser
-2. Use default import settings
+2. Use default import settings except choose:
+   - ✅ Enable **Preserve Smoothing Groups**
+   - **Import Normals and Tangents** (NOT "Generate")
 3. Move generated assets; Skeletal Mesh, Skeleton, and Material Instances (MI's) into proper folders as seen in UAssetGUI
 4. Delete auto-generated PhysicsAsset
 
@@ -219,8 +228,8 @@ You must use **UE 4.27** — other versions will break compatibility.
 
 > This makes your mesh mod usable by the game. In this example I am using the version that comes with a `.bat` for "drag n' drop" convenience.
 
-1. Create a folder with the following naming convention: `zNamedMod_P`  
-   - the first letter `z` ensures the mod is loaded after the main games `.pak`
+1. Create a folder with the following naming convention: `zzNamedMod_P`  
+   - the first letter `zz` ensures the mod is loaded after the main games `.pak`
    - `_P` means it is a "patch" to the game
 2. In that folder create another folder: `EDENSZERO`
 3. In you unreal project folder go to:
@@ -237,5 +246,3 @@ You must use **UE 4.27** — other versions will break compatibility.
 ```
 steamapps\common\EDENS ZERO\EDENSZERO\Content\Paks
 ```
-
-
