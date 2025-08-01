@@ -50,84 +50,58 @@ In this guide you will learn the basic workflow of modding Eden's Zero meshes fr
 
 
 4. Right click the desired character folder
-- Select 'Save folder packages' — Saves the raw Uassets which can be opened in UAssetGUI to view pathing information.
-- Select 'Export folder content' — Exports models to `.psk`/`.gltf` format and their textures to `.tga`
+- Select 'Save folder packages' — Saves the raw `.uasset` files, which can be opened in **UAssetGUI** to view import paths and metadata.
+- Select 'Export folder content' — Exports models to `.psk` format and their textures to `.tga`
   - You will be prompted to choose a Skeletal Mesh format:
-    - `.gltf` — Modern open format with better Blender compatibility
-    - `.psk` — ActorX mesh format
-	
----
+    - **Use `.psk`** — This format provides a clean and usable armature in Blender.
 
-## Choosing .psk vs .gltf
-
-| Format  | Pros                                                               | Cons                                                                                 |
-| ------- | ------------------------------------------------------------------ | ------------------------------------------------------------------------------------ |
-| `.gltf` | Correct mesh scale                                                 | Armature appears incorrectly (bones rotated/smaller)                                 |
-| `.psk`  | Clean armature display in Blender                                  | Requires manual scale fix on import; may import broken or partial outline meshes     |
-
-
-> Note: Weight painting and animation compatibility are equivalent for both formats.
-
-📌 In this guide, **the skeleton is only needed as a placeholder** to match Unreal’s expected structure. It will be discarded later.
+> ⚠️ `.gltf` export is not recommended for Eden's Zero. While it preserves material and outline mesh structure, the armature is heavily misaligned and often unusable. Most modders discard the armature anyway — making `.gltf` unnecessary overhead.
 
 ---
 
-## Blender Import – .gltf Workflow (Recommended) 
+## Choosing .psk (Recommended)
 
-Import the `.gltf` file directly via `File > Import > glTF 2.0`.
+| Format | Pros                        | Cons                                               |
+|--------|-----------------------------|----------------------------------------------------|
+| `.psk` | Clean armature, predictable | Needs manual scale fix; outlines may be incomplete |
 
-- No mesh scale change required — model appears correctly sized.
-- Materials and outline meshes are automatically included.
+> Note: The skeleton is only used to make UE accept the skeletal mesh — it’s discarded later.
 
 ---
 
 ## Blender Import – .psk Workflow
 
-1. Install the corresponding `import psk` plugin for your preferred Blender version.
+1. Install the corresponding `import .psk` plugin for your Blender version.
 2. Import with the following settings:
    - **Bone Length**: `3m`
    - **Scale**: `0.01`
 
 ![blender set](https://github.com/user-attachments/assets/e827b7dd-5c9a-4487-abc2-a59810ff166b)
 
+---
 
 ## Fixing Outline Meshes
 
-Many characters use a duplicated mesh with a special material to simulate black character outlines.
+Many characters use a duplicated mesh with a special material to simulate stylized black outlines.
 
-- `.gltf` often includes these materials automatically.
-- `.psk` may import broken outlines — delete and rebuild.
+- `.psk` may import partial or broken outlines — these should be deleted and rebuilt manually.
 
 ### Best Practice
 
-- Delete all outline meshes at the start (only delete working outlines if you plan on making mesh edits)
-  - While in edit mode, go to the materials tab in blender and select any MI with "Outline" in the name
-  - Click on "Select", this will select all vertices that are assigned to that outline material
-  - Delete this mesh entirely (especially if you used `.psk` format)
+- Delete all outline meshes at the start 
+  - While in Edit Mode, go to the **Materials tab** in Blender
+  - Select any slot with "Outline" in the name
+  - Click **Select** to highlight all vertices using that material
+  - Delete those faces or the entire mesh if needed
 
 ![blender ex 2](https://github.com/user-attachments/assets/c1017082-924d-44c1-b489-2eeb590b9692)
 
+- Continue modeling using only the clean base mesh
+- When finished:
+  - Press `Shift + D` to duplicate the mesh (stay in the same object)
+  - Assign the outline material to the duplicate portion
 
-  - Work only with the base mesh (Make your mod)
-  - After modeling, duplicate the base mesh and re-assign the outline material ( Shift + D to duplicate, then right click to deselect)
-     - Don't make the duplicate a separate object, you want the duplicate mesh to be joined with the original
-
----
-
-## Check Material Assignments
-
-1. Open the original mesh `.uasset` in UAssetGUI
-2. Under **Import Data**, find the material slots
-<img width="1089" height="372" alt="image" src="https://github.com/user-attachments/assets/ab4c26d9-90dd-46dd-94b9-abcc24aa6f4a" />
-
-3. In Blender:
-   - Match material slot names
-   - Assign materials to correct faces
-
-![Blender ex 4](https://github.com/user-attachments/assets/90c86a78-5be1-4922-9218-6affd4b2d2a7)
-
-> Incorrect slot names/order can break materials in-game. In this example I checked that each material had the correct assigned mesh. There should be two outline materials and two clothing materials for this example.
-
+> 📝 Don't separate the outline as a new object — it should remain joined with the base mesh for correct in-game behavior.
 
 
 ---
