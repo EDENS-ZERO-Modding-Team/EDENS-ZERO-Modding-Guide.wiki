@@ -2,7 +2,7 @@
 
 *A complete guide to mesh-only modding (reusing in-game textures and materials)*
 
-*Last updated: July 31, 2025*
+*Last updated: August 1, 2025*
 
 ---
 
