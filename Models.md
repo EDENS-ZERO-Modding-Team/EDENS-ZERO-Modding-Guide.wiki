@@ -135,7 +135,7 @@ Many characters use a duplicated mesh with a special material to simulate black 
 ## Exporting FBX from Blender
 
 Export your mesh using these settings:
-
+> ⚠️ Make sure both the mesh and armature are selected in the viewport
 - ✅ Enable **Include > Selected Objects**
   - Make sure your armature and mesh are selected
 - **Geometry > Smoothing**: `Face`
