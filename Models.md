@@ -112,7 +112,7 @@ Export your mesh using these settings:
 > ⚠️ Make sure both the mesh and armature are selected in the viewport
 - ✅ Enable **Include > Selected Objects**
   - Make sure your armature and mesh are selected
-- **Geometry > Smoothing**: `Face`
+- **Geometry > Smoothing**: `Normals Only`
 - ✅ Enable **Geometry > Tangent Space**
 - ✅ Enable **Armature > Only Deform Bones**
 - ❌ Disable **Armature > Add Leaf Bones**
