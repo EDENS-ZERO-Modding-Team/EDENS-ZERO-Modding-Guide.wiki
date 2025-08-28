@@ -106,6 +106,23 @@ Many characters use a duplicated mesh with a special material to simulate styliz
 
 ---
 
+## Check Material Assignments
+
+1. Open the original mesh `.uasset` in UAssetGUI
+2. Under **Import Data**, find the material slots
+<img width="1089" height="372" alt="image" src="https://github.com/user-attachments/assets/ab4c26d9-90dd-46dd-94b9-abcc24aa6f4a" />
+
+3. In Blender:
+   - Match material slot names
+   - Assign materials to correct faces
+
+![Blender ex 4](https://github.com/user-attachments/assets/90c86a78-5be1-4922-9218-6affd4b2d2a7)
+
+> Incorrect slot names/order can break materials in-game. In this example I checked that each material had the correct assigned mesh. There should be two outline meshes and two clothing meshes for this example.
+
+
+---
+
 ## Exporting FBX from Blender
 
 Export your mesh using these settings:
