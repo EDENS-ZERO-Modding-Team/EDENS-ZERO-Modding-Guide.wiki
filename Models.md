@@ -118,7 +118,7 @@ Many characters use a duplicated mesh with a special material to simulate styliz
 
 ![Blender ex 4](https://github.com/user-attachments/assets/90c86a78-5be1-4922-9218-6affd4b2d2a7)
 
-> Incorrect slot names/order can break materials in-game. In this example I checked that each material had the correct assigned mesh. There should be two outline meshes and two clothing meshes for this example.
+> Incorrect slot names/order can break materials in-game. In this example I checked that each material had the correct assigned mesh. In this example there is a clothing mesh, clothing outline mesh, Body mesh, and Body outline mesh. 
 
 
 ---
