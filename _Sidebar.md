@@ -11,7 +11,7 @@
   - Converting to TGA
   - Importing to UE
 
-• Models
+• Models(Models)
   - [Overview](Models#overview)
   - [Extracting with UModel](Models#exporting-from-umodel)
   - [Blender Workflow](Models#blender-import--gltf-workflow-recommended)
