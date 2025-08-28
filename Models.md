@@ -21,7 +21,7 @@ In this guide you will learn the basic workflow of modding Eden's Zero meshes fr
 
 - [UModel (UE Viewer)](https://www.gildor.org/en/projects/umodel) — to extract game models
 - [Blender](https://www.blender.org/) (Version 3.4 **or higher** recommended)
-- **Blender glTF importer**
+- **Blender glTF importer** (included with blender)
 - [Blender 3.x PSK Addon](https://github.com/Befzz/blender3d_import_psk_psa)
 - [Blender 4.x PSK Addon](https://github.com/DarklightGames/io_scene_psk_psa/) (not as reliable as 3.x)
   - Only imports 1 psk at a time
