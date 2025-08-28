@@ -1,17 +1,17 @@
 • [Home](Home)
   - [Tools & Plugins](https://github.com/EDENS-ZERO-Modding-Team/EDENS-ZERO-Modding-Guide/wiki/Tools-&-Plugins#tool-and-plugin-list)
-  - [Extracting Game Files](Extracting-game-files)
-  - [Creating UE Project](https://github.com/EDENS-ZERO-Modding-Team/EDENS-ZERO-Modding-Guide/wiki/Creating-Uproject)
-  - [Packaging Mods](Packaging-Mods)
-  - [Installing Mods](Installing-Mods)
+  - Extracting Game Files
+  - Creating UE Project
+  - Packaging Mods
+  - Installing Mods
 
-• [Textures](Textures)
-  - [Overview](Textures#overview)
-  - [Previewing and Exporting](Textures#previewing-and-exporting)
-  - [Converting to TGA](Textures#converting-to-tga)
-  - [Importing to UE](Textures#importing-to-ue)
+• Textures
+  - Overview
+  - Previewing and Exporting
+  - Converting to TGA
+  - Importing to UE
 
-• [Models](Models)
+• Models
   - [Overview](Models#overview)
   - [Extracting with UModel](Models#exporting-from-umodel)
   - [Blender Workflow](Models#blender-import--gltf-workflow-recommended)
@@ -21,19 +21,19 @@
   - [Unreal Setup](Models#unreal-engine-setup-ue-427-only)
   - [Packing the Mod](Models#packing-with-unrealpak)
 
-• [Materials](Materials)
-  - [Overview](Materials#overview)
-  - [Previewing and Exporting](Materials#previewing-and-exporting)
-  - [Workflow in UE](Materials#workflow-in-ue)
-  - [Dynamic Material](Dynamic-Material)
-  - [Creating a Material Instance](Creating-A-Material-Instance)
+• Materials
+  - Overview
+  - Previewing and Exporting
+  - Workflow in UE
+  - Dynamic Material
+  - Creating a Material Instance
 
-• [Physics](Physics)
-  - [Overview](Physics#overview)
-  - [Cloth Simulation](Physics#cloth-simulation)
-  - [Chaos Cloth System](Physics#chaos-cloth-system)
-  - [AnimDynamics](Physics#animdynamics)
-  - [Spring Controller](Physics#spring-controller-for-jiggle-bone-physic--wrote-by-misberave)
+• Physics
+  - Overview
+  - Cloth Simulation
+  - Chaos Cloth System
+  - AnimDynamics
+  - Spring Controller
 
 • [ID Library](ID's-Library)
   - [Overview](ID's-Library#overview)
@@ -43,9 +43,9 @@
   - [Asset Information](ID's-Library#asset-information)
   - [Modding Guidelines](ID's-Library#modding-guidelines)
 
-• [Audio](Audio)
-  - [Overview](Audio#overview)
-  - [Workflow](Audio#workflow)
+• Audio
+  - Overview
+  - Workflow
 
-• [Modifying Uasset Files](Modifying-Uasset)
-  - [Workflow in UassetGUI](Modifying-Uasset#workflow-in-uassetgui)
+• Modifying Uasset Files
+  - Workflow in UassetGUI
