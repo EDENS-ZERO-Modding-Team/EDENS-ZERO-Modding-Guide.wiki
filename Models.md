@@ -110,7 +110,7 @@ Many characters use a duplicated mesh with a special material to simulate styliz
 
 1. Open the original mesh `.uasset` in UAssetGUI
 2. Under **Import Data**, find the material slots
-<img width="1089" height="372" alt="image" src="https://github.com/user-attachments/assets/ab4c26d9-90dd-46dd-94b9-abcc24aa6f4a" />
+<img width="918" height="336" alt="image" src="https://github.com/user-attachments/assets/9c1bf042-4940-46ee-a807-84c454687cda" />
 
 3. In Blender:
    - Match material slot names
